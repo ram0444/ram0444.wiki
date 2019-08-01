@@ -1,4 +1,4 @@
-**[OP Singhania](https://www.facebook.com/omprakash.singhania.52)** , a stalwart in the field of **[Chartered Accountant’s ](https://www.indiamart.com/opsinghania-company/aboutus.html)**has set benchmark in every core of deliverables in his domain. But let us take a first look at OP Singhania’s Giving.
+**[OP Singhania](https://www.facebook.com/omprakash.singhania.52)** , a stalwart in the field of **[Chartered Accountant’s](https://www.indiamart.com/opsinghania-company/aboutus.html)**has set benchmark in every core of deliverables in his domain. But let us take a first look at OP Singhania’s Giving.
 
 Apart from accounting as a profession, he always had an inclination towards getting himself associated some good work supporting a good cause.
 
